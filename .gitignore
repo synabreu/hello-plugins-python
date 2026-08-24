@@ -1,0 +1,30 @@
+# Python 실행 및 테스트 산출물
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 가상 환경과 빌드 산출물
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# 환경 변수와 로컬 인증 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# 편집기 및 운영체제 파일
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

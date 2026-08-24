@@ -1,0 +1,15 @@
+[project]
+name = "hello-plugins-openai-plugin"
+version = "1.0.0"
+description = "A minimal Python MCP server for an OpenAI Plugin"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp[cli]==1.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
